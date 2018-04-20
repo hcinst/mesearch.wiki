@@ -1,4 +1,5 @@
 Welcome to the MeSearch wiki!
+- [Events](https://github.com/hcinst/mesearch/wiki/Events) - online and local meetups (e.g., conference workshops)
 
 - [Project Summary](https://github.com/hcinst/mesearch/wiki/Project-Summary) - overview
 - [Mission](https://github.com/hcinst/mesearch/wiki/Mission) - mission and scope
