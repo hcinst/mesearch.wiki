@@ -1,0 +1,1 @@
+Mission statement and project scope
