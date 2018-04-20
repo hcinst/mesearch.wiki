@@ -1,4 +1,7 @@
 Welcome to the MeSearch wiki!
+
+Please find our slides from the Citizen Science Conference in Salzburg, Austria   
+
 - [Events](https://github.com/hcinst/mesearch/wiki/Events) - online and local meetups (e.g., conference workshops)
 
 - [Project Summary](https://github.com/hcinst/mesearch/wiki/Project-Summary) - overview
