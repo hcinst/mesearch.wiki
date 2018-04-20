@@ -1,3 +1,5 @@
 Welcome to the MeSearch wiki!
 
-[Project Summary](https://www.google.com)
+Overview
+*[Project Summary](https://github.com/hcinst/mesearch/wiki/Project-Summary)
+*[Mission](https://github.com/hcinst/mesearch/wiki/Mission)
